@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>자동 조명의 작동 원리 · My Tech Story</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="frame site-width">
+      <span class="brand">My Tech Story</span>
+      <span class="story-name">자동 조명의 작동 원리</span>
+    </div>
+  </header>
+  <main class="frame stage">
+    <noscript>장면을 탐색하려면 브라우저에서 JavaScript를 사용하도록 설정해야 한다.</noscript>
+    <nav class="navigation top-nav" aria-label="상단 장면 이동">
+      <div class="controls">
+        <button type="button" data-step="-1" disabled><span aria-hidden="true">←</span> 이전</button>
+        <button type="button" data-step="1" disabled>다음 <span aria-hidden="true">→</span></button>
+      </div>
+      <span class="position" data-position></span>
+    </nav>
+    <article aria-labelledby="scene-title">
+      <header class="scene-heading">
+        <p class="source-kind">교육용 예시</p>
+        <h1 id="scene-title" tabindex="-1"></h1>
+        <p class="lead" id="scene-lead"></p>
+      </header>
+      <figure class="figure">
+        <div id="diagram"></div>
+        <figcaption id="diagram-caption"></figcaption>
+      </figure>
+      <section class="summary" aria-label="장면 정리">
+        <p id="transition"></p>
+        <button type="button" id="open-details" aria-haspopup="dialog" aria-controls="details" aria-keyshortcuts="P">상세 설명 <kbd>P</kbd></button>
+      </section>
+    </article>
+    <nav class="navigation bottom-nav" aria-label="하단 장면 이동">
+      <span class="position" data-position></span>
+      <div class="controls">
+        <button type="button" data-step="-1" disabled><span aria-hidden="true">←</span> 이전</button>
+        <button type="button" data-step="1" disabled>다음 <span aria-hidden="true">→</span></button>
+      </div>
+    </nav>
+  </main>
+  <dialog id="details" aria-labelledby="details-title">
+    <div class="panel-heading">
+      <h2 id="details-title">상세 설명</h2>
+      <form method="dialog"><button type="submit" autofocus>닫기</button></form>
+    </div>
+    <div class="panel-body" role="region" aria-label="보충 내용" tabindex="0">
+      <p id="detail-text"></p>
+      <p class="source-kind">교육용 예시</p>
+    </div>
+  </dialog>
+</body>
+</html>
