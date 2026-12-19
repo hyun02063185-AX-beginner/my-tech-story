@@ -29,6 +29,8 @@ v0.1 Beta
 
 ## 제작 흐름
 
+Story Interview, Story First, Knowledge Placement, Progressive Learning, Visual First, Design Consistency를 제작 원칙으로 삼는다. [시각화 설계](references/visual-design.md)의 세 계층을 함께 적용한다. 필수 품질은 모든 스토리에서 확보하고, 미적 권장 원칙은 장면의 학습 목적에 맞게 활용하며, 기본 디자인은 사용자와 합의한 디자인으로 바꿀 수 있다.
+
 1. **Story Interview와 방향 승인** · 제공 자료를 먼저 확인하고 [인터뷰 지침](references/interview.md)에서 선택한 모드의 기준을 읽는다. 답을 모르는 항목만 질문하고 Story Brief를 작성한다. 사용자에게 제시한 Brief의 승인을 명시적으로 받기 전에는 이야기 상세 설계와 웹 구현을 진행하지 않는다.
 2. **Story First와 점진적 학습** · 승인된 Brief로 [이야기 원고](references/story-design.md)를 작성하고 [장면 및 지식 배치표](references/knowledge-placement.md)를 채운다. 각 장면의 결과가 다음 장면의 필요로 이어지는지 확인한 뒤 시각화를 설계한다.
 3. **Visual First와 시안 승인** · [시각화 설계](references/visual-design.md) 형식으로 장면별 시각화 계획과 실제로 볼 수 있는 대표 시각화 시안을 제시한다. 사용자가 현재 시안을 명시적으로 승인하기 전에는 구현 파일을 생성하거나 수정하지 않는다. 변경 요청이 있으면 수정한 산출물을 다시 보여 준다. 학습 목표나 범위가 바뀌면 Brief 승인부터 다시 진행한다.
